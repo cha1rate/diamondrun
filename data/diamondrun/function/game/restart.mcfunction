@@ -19,3 +19,5 @@ schedule function diamondrun:system/set_on_game/1 100
 scoreboard players set $timer phase2 1000
 # ダイヤのカウントをリセット
 scoreboard players set @a points 0
+# スコアボードを削除
+scoreboard objectives setdisplay sidebar

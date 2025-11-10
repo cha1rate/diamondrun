@@ -12,6 +12,7 @@ gamemode adventure @a
 execute as @a store result score @s points run clear @s diamond 0
 function diamondrun:utility/get_min
 clear @a diamond
+scoreboard objectives setdisplay sidebar points
 
 # ラウンド数の更新
 scoreboard players add $system round 1
